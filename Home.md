@@ -5,4 +5,4 @@
 If you're a developer, keep reading to see how you can make use of this library.
 
 * [Packet Interceptor](https://github.com/Krymonota/MCPacketLibrary/wiki/Packet-Interceptor)
-* [Packet Wrapper][https://github.com/Krymonota/MCPacketLibrary/wiki/Packet-Wrapper]
+* [Packet Wrapper](https://github.com/Krymonota/MCPacketLibrary/wiki/Packet-Wrapper)
