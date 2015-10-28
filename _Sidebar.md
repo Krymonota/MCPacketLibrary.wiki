@@ -1,5 +1,5 @@
 ## [Home](https://github.com/Krymonota/MCPacketLibrary/wiki)
-...
+* [Maven Dependency](https://github.com/Krymonota/MCPacketLibrary/wiki/Maven-Dependency)
 
 ## [Packet Interceptor](https://github.com/Krymonota/MCPacketLibrary/wiki/Packet-Interceptor)
 * [Creating Listeners](https://github.com/Krymonota/MCPacketLibrary/wiki/Creating-Listeners)
